@@ -16,6 +16,7 @@
                         borderDark: '#1e293b',
                         accentBlue: '#38bdf8',
                         accentPurple: '#818cf8',
+                        awsOrange: '#ff9900',
                     }
                 }
             }
@@ -30,6 +31,9 @@
         }
         .glow-avatar {
             box-shadow: 0 0 35px -5px rgba(56, 189, 248, 0.25);
+        }
+        .glow-badge {
+            filter: drop-shadow(0 0 18px rgba(255, 153, 0, 0.18));
         }
     </style>
 </head>
@@ -54,7 +58,7 @@
 
         <!-- Split Hero Section -->
         <section id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             <!-- Profile Image Column -->
             <div class="lg:col-span-4 flex justify-center lg:justify-start">
                 <div class="relative group">
@@ -68,9 +72,15 @@
 
             <!-- Content Column -->
             <div class="lg:col-span-8 space-y-6">
-                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-xs font-mono">
-                    <span class="w-2 h-2 rounded-full bg-accentBlue animate-pulse"></span>
-                    <span>Senior Software Development Engineer</span>
+                <div class="flex flex-wrap gap-2">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-accentBlue animate-pulse"></span>
+                        <span>Senior Software Development Engineer</span>
+                    </div>
+                    <a href="#certifications" class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-awsOrange/10 border border-awsOrange/30 text-awsOrange text-xs font-mono hover:bg-awsOrange/20 transition">
+                        <i class="fa-brands fa-aws"></i>
+                        <span>3× AWS Certified</span>
+                    </a>
                 </div>
                 <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
                     Hi, I'm <span class="gradient-text">Lino Sebastian</span>.
@@ -120,10 +130,10 @@
                 <span>Technical Expertise</span>
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                
+
                 <div class="p-6 rounded-xl bg-cardDark border border-borderDark space-y-3">
                     <div class="text-accentBlue text-xl"><i class="fa-solid fa-code"></i></div>
-                    <h3 class="text-lg font-semibold text-white">Backend & Languages</h3>
+                    <h3 class="text-lg font-semibold text-white">Backend &amp; Languages</h3>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">Java 21</span>
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">Kotlin</span>
@@ -136,7 +146,7 @@
 
                 <div class="p-6 rounded-xl bg-cardDark border border-borderDark space-y-3">
                     <div class="text-accentPurple text-xl"><i class="fa-solid fa-cloud"></i></div>
-                    <h3 class="text-lg font-semibold text-white">Cloud & DevOps</h3>
+                    <h3 class="text-lg font-semibold text-white">Cloud &amp; DevOps</h3>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">AWS (Lambda, SQS, EventBridge)</span>
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">DynamoDB</span>
@@ -148,7 +158,7 @@
 
                 <div class="p-6 rounded-xl bg-cardDark border border-borderDark space-y-3">
                     <div class="text-accentBlue text-xl"><i class="fa-solid fa-sitemap"></i></div>
-                    <h3 class="text-lg font-semibold text-white">Architecture & Patterns</h3>
+                    <h3 class="text-lg font-semibold text-white">Architecture &amp; Patterns</h3>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">Distributed Systems</span>
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">Hexagonal Architecture</span>
@@ -159,7 +169,7 @@
 
                 <div class="p-6 rounded-xl bg-cardDark border border-borderDark space-y-3">
                     <div class="text-accentPurple text-xl"><i class="fa-solid fa-database"></i></div>
-                    <h3 class="text-lg font-semibold text-white">Data & Observability</h3>
+                    <h3 class="text-lg font-semibold text-white">Data &amp; Observability</h3>
                     <div class="flex flex-wrap gap-2 pt-2">
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">PostgreSQL</span>
                         <span class="px-3 py-1 bg-slate-800 text-xs text-slate-300 rounded-md font-mono border border-slate-700">MySQL</span>
@@ -225,9 +235,9 @@
                 <span class="text-accentBlue font-mono text-lg">03.</span>
                 <span>Work History</span>
             </h2>
-            
+
             <div class="relative border-l-2 border-borderDark ml-3 space-y-12">
-                
+
                 <div class="relative pl-8 group">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-cardDark border-2 border-accentBlue group-hover:bg-accentBlue transition"></div>
                     <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-2">
@@ -251,7 +261,7 @@
                     <ul class="list-disc list-inside space-y-2 text-slate-400 text-sm leading-relaxed">
                         <li>Engineered enterprise-grade, multi-tenant microservices using Spring Boot.</li>
                         <li>Spearheaded architectural migration from monolith structures to modular, distributed microservices.</li>
-                        <li>Automated CI/CD workflows using Jenkins and containerized services using Docker & Kubernetes.</li>
+                        <li>Automated CI/CD workflows using Jenkins and containerized services using Docker &amp; Kubernetes.</li>
                     </ul>
                 </div>
 
@@ -280,28 +290,98 @@
                 <span>Certifications</span>
             </h2>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                <a href="https://www.credly.com/badges/f3232090-3c96-45e3-9e62-fc38353a3a26" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
-                    <div>
-                        <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Agile Explorer</p>
-                        <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
-                </a>
-                <a href="https://www.credly.com/badges/60a8755d-6161-4474-a1c8-9741083103a9" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
-                    <div>
-                        <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Agile Advocate</p>
-                        <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
-                </a>
-                <a href="https://www.credly.com/badges/7f57c9fb-544e-4b16-9a19-323a8ec38a43" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
-                    <div>
-                        <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Garage Essentials</p>
-                        <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
-                </a>
+            <!-- AWS Certifications (featured, with badge images)
+                 1. Save each badge PNG from your Credly badge page into an "images/" folder in the repo,
+                    using the filenames below (or change the src paths).
+                 2. Replace each href="#" with that badge's Credly URL.
+                 If an image is missing, an AWS icon is shown instead. -->
+            <div class="space-y-3">
+                <h3 class="text-xs font-mono text-awsOrange uppercase tracking-widest flex items-center space-x-2">
+                    <i class="fa-brands fa-aws text-base"></i>
+                    <span>Amazon Web Services</span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+                    <!-- AWS Certified Developer – Associate -->
+                    <a href="https://www.credly.com/badges/f9ee427f-0ed1-4631-aa47-a06981643545/public_url" target="_blank" rel="noopener" class="p-6 rounded-xl bg-cardDark border border-borderDark hover:border-awsOrange transition group flex flex-col items-center text-center space-y-4">
+                        <div class="w-28 h-28 flex items-center justify-center">
+                            <img src="aws-certified-developer-associate.png" alt="AWS Certified Developer – Associate badge" class="w-28 h-28 object-contain glow-badge group-hover:scale-105 transition duration-300" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                            <div style="display:none" class="w-24 h-24 rounded-full bg-awsOrange/10 border border-awsOrange/30 items-center justify-center text-awsOrange text-4xl"><i class="fa-brands fa-aws"></i></div>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="inline-block px-2 py-0.5 rounded bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-[10px] font-mono uppercase tracking-wider">Associate</span>
+                            <p class="text-sm font-bold text-white group-hover:text-awsOrange transition">AWS Certified Developer – Associate</p>
+                            <p class="text-xs text-slate-500 font-mono">Issued Oct 2026</p>
+                        </div>
+                        <span class="text-xs font-mono text-slate-500 group-hover:text-awsOrange transition flex items-center space-x-2">
+                            <span>Verify on Credly</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </a>
+
+                    <!-- AWS Certified AI Practitioner -->
+                    <a href="https://www.credly.com/badges/c00c34ff-5880-4ade-b1a3-08a174a979be/public_url" target="_blank" rel="noopener" class="p-6 rounded-xl bg-cardDark border border-borderDark hover:border-awsOrange transition group flex flex-col items-center text-center space-y-4">
+                        <div class="w-28 h-28 flex items-center justify-center">
+                            <img src="aws-certified-ai-practitioner.png" alt="AWS Certified AI Practitioner badge" class="w-28 h-28 object-contain glow-badge group-hover:scale-105 transition duration-300" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                            <div style="display:none" class="w-24 h-24 rounded-full bg-awsOrange/10 border border-awsOrange/30 items-center justify-center text-awsOrange text-4xl"><i class="fa-brands fa-aws"></i></div>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="inline-block px-2 py-0.5 rounded bg-accentPurple/10 border border-accentPurple/20 text-accentPurple text-[10px] font-mono uppercase tracking-wider">Foundational</span>
+                            <p class="text-sm font-bold text-white group-hover:text-awsOrange transition">AWS Certified AI Practitioner</p>
+                            <p class="text-xs text-slate-500 font-mono">Issued Sep 2026</p>
+                        </div>
+                        <span class="text-xs font-mono text-slate-500 group-hover:text-awsOrange transition flex items-center space-x-2">
+                            <span>Verify on Credly</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </a>
+
+                    <!-- AWS Certified Cloud Practitioner -->
+                    <a href="https://www.credly.com/badges/f8d263c8-e4f0-4420-8587-cec47f879285/public_url" target="_blank" rel="noopener" class="p-6 rounded-xl bg-cardDark border border-borderDark hover:border-awsOrange transition group flex flex-col items-center text-center space-y-4">
+                        <div class="w-28 h-28 flex items-center justify-center">
+                            <img src="aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner badge" class="w-28 h-28 object-contain glow-badge group-hover:scale-105 transition duration-300" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                            <div style="display:none" class="w-24 h-24 rounded-full bg-awsOrange/10 border border-awsOrange/30 items-center justify-center text-awsOrange text-4xl"><i class="fa-brands fa-aws"></i></div>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="inline-block px-2 py-0.5 rounded bg-accentPurple/10 border border-accentPurple/20 text-accentPurple text-[10px] font-mono uppercase tracking-wider">Foundational</span>
+                            <p class="text-sm font-bold text-white group-hover:text-awsOrange transition">AWS Certified Cloud Practitioner</p>
+                            <p class="text-xs text-slate-500 font-mono">Issued Oct 2026</p>
+                        </div>
+                        <span class="text-xs font-mono text-slate-500 group-hover:text-awsOrange transition flex items-center space-x-2">
+                            <span>Verify on Credly</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Other Certifications -->
+            <div class="space-y-3">
+                <h3 class="text-xs font-mono text-slate-500 uppercase tracking-widest">Other Credentials</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <a href="https://www.credly.com/badges/f3232090-3c96-45e3-9e62-fc38353a3a26" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Agile Explorer</p>
+                            <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
+                    </a>
+                    <a href="https://www.credly.com/badges/60a8755d-6161-4474-a1c8-9741083103a9" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Agile Advocate</p>
+                            <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
+                    </a>
+                    <a href="https://www.credly.com/badges/7f57c9fb-544e-4b16-9a19-323a8ec38a43" target="_blank" class="p-4 rounded-xl bg-cardDark border border-borderDark hover:border-accentBlue transition group flex items-center justify-between">
+                        <div>
+                            <p class="text-sm font-bold text-white group-hover:text-accentBlue transition">Garage Essentials</p>
+                            <p class="text-xs text-slate-500 font-mono">Credly Verified</p>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-500 group-hover:text-accentBlue"></i>
+                    </a>
+                </div>
             </div>
         </section>
 
